@@ -1,0 +1,61 @@
+complaint_text,department
+"There has been no electricity in our entire residential area of Green Valley since 3 AM this morning.",Electricity
+"My shop, 'Quick Mart' on MG Road, has had a complete power failure for the last two hours.",Electricity
+"The entire industrial sector 5 is down due to the power outage.",Electricity
+"My lights are flickering constantly, and I'm worried it will damage my appliances.",Electricity
+"A sudden power surge damaged my television and refrigerator.",Electricity
+"The streetlight in front of my house (Pole No. XYZ-123) has not been working for over a week.",Electricity
+"It is completely dark on the main road near the city park as all the streetlights are off.",Electricity
+"An electricity wire has snapped and fallen on the road in our locality. It is extremely dangerous.",Electricity
+"Sparks are coming from the electricity pole on our street. It needs immediate attention.",Electricity
+"I have received an unusually high electricity bill this month. I believe the meter reading is incorrect.",Electricity
+"My electricity meter is running too fast even when most appliances are switched off.",Electricity
+"Complete blackout in our street, but the next street over has power.",Electricity
+"We are experiencing severe voltage fluctuations at our factory. The machinery is tripping repeatedly.",Electricity
+"The door of the transformer distribution box near the playground is open, and wires are exposed.",Electricity
+"A low-hanging power line is touching the branches of a tree in my backyard.",Electricity
+"I have not received my electricity bill for the last two months.",Electricity
+"The power went out and has not come back on. Is there an estimated time for restoration?",Electricity
+"The voltage in our store is so low that the coolers are not working effectively.",Electricity
+"A streetlight is continuously on even during the daytime, wasting electricity.",Electricity
+"There is a constant buzzing sound from the electric pole, and it smells like something is burning.",Electricity
+"We have not received any water in our taps for the last two days in Rosewood Colony.",Water
+"There is no water supply at my residence, 45 Park Avenue, since this morning.",Water
+"A major water pipe has burst on the main road, and thousands of liters of clean water are being wasted.",Water
+"There is a continuous leakage from the water meter installed at my home.",Water
+"The tap water is extremely muddy and brown in color today. It is not usable.",Water
+"There is a strong, foul smell coming from our drinking water. It smells like sewage.",Water
+"The water pressure in our home is extremely low. It's just a trickle in the upstairs bathroom.",Water
+"It takes almost an hour to fill a single bucket because the water flow is so slow.",Water
+"Requesting a water tanker as there's been an emergency shutdown in our locality.",Water
+"I can see water seeping out from the pavement in front of my shop. I suspect an underground pipeline leak.",Water
+"We are getting dirty water with visible particles in it for the past three days.",Water
+"The pressure is so low that my water purifier and washing machine are unable to function.",Water
+"No water supply on the top floors of our building, while the ground floor has it.",Water
+"Clean water is leaking from a public tap and flooding the street.",Water
+"We suspect drain water is getting mixed with the drinking water supply line.",Water
+"The water supplied to our area is yellowish and has a bad odor.",Water
+"My water bill is very high, I think there is an undetected leak somewhere on my property.",Water
+"The valve on the main supply line is leaking constantly.",Water
+"The water has a bleach-like chemical smell and is causing skin irritation.",Water
+"Low water pressure is a persistent problem in our entire neighborhood.",Water
+"There is a very large and dangerous pothole in the middle of the main road near the hospital.",Transport
+"The entire stretch of road in front of the public school is broken and needs immediate resurfacing.",Transport
+"The traffic light at the city square intersection is stuck on red, causing a massive traffic jam.",Transport
+"The pedestrian crossing signal is not working at the junction near the mall.",Transport
+"The storm-water drain in our street is completely clogged, causing water to stagnate after the rain.",Transport
+"Heavy waterlogging on the main road under the flyover is making it impossible for vehicles to pass.",Transport
+"A food vendor has set up a permanent stall on the footpath, forcing pedestrians to walk on the busy road.",Transport
+"Construction material (sand, bricks) has been dumped on the side of the road, blocking one lane.",Transport
+"My car's tire was damaged after hitting a deep pothole on the highway flyover.",Transport
+"All the lights at the four-way crossing are blinking yellow, creating confusion and a risk of accidents.",Transport
+"The drainage system in the market area is overflowing, and dirty water is spilling onto the road.",Transport
+"An abandoned vehicle has been parked on the road for months, occupying valuable space.",Transport
+"The manhole cover is a bit loose, creating a deep hole on the road.",Transport
+"The timer on the traffic light is faulty; it changes from green to red in just a few seconds.",Transport
+"Even with a little rain, the entire street gets flooded due to a blocked drain.",Transport
+"Shopkeepers have extended their shops and are displaying their goods on the pavement.",Transport
+"A fallen tree is blocking the road after the storm last night.",Transport
+"The road surface is uneven and cracked, making it unsafe for two-wheelers.",Transport
+"The signal is not visible because tree branches are blocking it.",Transport
+"Debris from a demolished building is obstructing the entire side lane.",Transport

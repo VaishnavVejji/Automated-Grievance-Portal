@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kerala State Governance – Grievance Portal</title>
+    <meta name="description"
+        content="Official citizen grievance portal for Kerala State Governance. Register, track, and resolve your complaints online." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;500;600;700;800&family=Noto+Serif:wght@400;600;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ── Government of Kerala Top Strip ─────────────────────── -->
+    <div id="gov-strip">
+        <!-- Ashoka Chakra SVG -->
+        <svg width="16" height="16" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <circle cx="50" cy="50" r="46" stroke="#003580" stroke-width="7" fill="none" />
+            <circle cx="50" cy="50" r="7" fill="#003580" />
+            <g stroke="#003580" stroke-width="3.5">
+                <line x1="50" y1="4" x2="50" y2="96" />
+                <line x1="4" y1="50" x2="96" y2="50" />
+                <line x1="17" y1="17" x2="83" y2="83" />
+                <line x1="83" y1="17" x2="17" y2="83" />
+                <line x1="7" y1="30" x2="93" y2="70" />
+                <line x1="93" y1="30" x2="7" y2="70" />
+                <line x1="30" y1="7" x2="70" y2="93" />
+                <line x1="70" y1="7" x2="30" y2="93" />
+                <line x1="12" y1="40" x2="88" y2="60" />
+                <line x1="88" y1="40" x2="12" y2="60" />
+                <line x1="40" y1="12" x2="60" y2="88" />
+                <line x1="60" y1="12" x2="40" y2="88" />
+            </g>
+        </svg>
+        <span>Govt. of Kerala &nbsp;·&nbsp; Grievance Portal</span>
+    </div>
+
+    <!-- APP SHELL -->
+    <div id="app">
+
+        <!-- Global Navbar (hidden on auth screens) -->
+        <header id="global-navbar" class="navbar hidden">
+            <div class="navbar-inner">
+                <!-- Back Button -->
+                <button id="back-btn" onclick="goBack()" aria-label="Go back"
+                    style="display:none;align-items:center;gap:6px;background:none;border:none;color:var(--text-primary,#e2e8f0);cursor:pointer;padding:6px 10px;border-radius:10px;font-size:0.85rem;font-weight:600;transition:background 0.15s"
+                    onmouseover="this.style.background='rgba(255,255,255,0.08)'"
+                    onmouseout="this.style.background='none'">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="15 18 9 12 15 6" />
+                    </svg>
+                    Back
+                </button>
+
+                <div class="navbar-brand">
+                    <div class="navbar-logo">
+                        <!-- Ashoka Chakra emblem -->
+                        <svg width="26" height="26" viewBox="0 0 100 100" fill="none">
+                            <circle cx="50" cy="50" r="44" stroke="url(#logoGrad)" stroke-width="8" fill="none" />
+                            <circle cx="50" cy="50" r="8" fill="url(#logoGrad)" />
+                            <g stroke="url(#logoGrad)" stroke-width="3">
+                                <line x1="50" y1="6" x2="50" y2="94" />
+                                <line x1="6" y1="50" x2="94" y2="50" />
+                                <line x1="19" y1="19" x2="81" y2="81" />
+                                <line x1="81" y1="19" x2="19" y2="81" />
+                                <line x1="9" y1="32" x2="91" y2="68" />
+                                <line x1="91" y1="32" x2="9" y2="68" />
+                                <line x1="32" y1="9" x2="68" y2="91" />
+                                <line x1="68" y1="9" x2="32" y2="91" />
+                            </g>
+                            <defs>
+                                <linearGradient id="logoGrad" x1="0" y1="0" x2="100" y2="100"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop stop-color="#6366f1" />
+                                    <stop offset="1" stop-color="#4f46e5" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="navbar-title-block">
+                        <span class="navbar-title">Govt. of Kerala</span>
+                        <span class="navbar-subtitle">GRIEVANCE PORTAL</span>
+                    </div>
+                </div>
+                <div class="navbar-actions">
+                    <button class="icon-btn" id="notif-btn" aria-label="Notifications">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                        </svg>
+                        <span class="notif-badge">3</span>
+                    </button>
+                    <button class="icon-btn avatar-btn" id="profile-btn" aria-label="Profile"
+                        onclick="document.getElementById('profile-modal').classList.remove('hidden')">
+                        <div class="avatar">R</div>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- ============================================================
+       SCREEN: LOGIN / SIGNUP
+  ============================================================ -->
+        <section id="screen-auth" class="screen active">
+            <div class="auth-bg">
+                <div class="auth-blob blob-1"></div>
+                <div class="auth-blob blob-2"></div>
+            </div>
+            <div class="auth-container">
+                <!-- Badge -->
+                <div class="auth-gov-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.5">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M12 8v4l3 3" />
+                    </svg>
+                    GOVERNMENT OF KERALA
+                </div>
+
+                <!-- Shield Icon -->
+                <div class="auth-shield">
+                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                        <path d="M24 4L8 10v14c0 9.94 6.86 19.23 16 22 9.14-2.77 16-12.06 16-22V10L24 4z"
+                            fill="url(#shieldGrad)" />
+                        <path d="M17 24l5 5 9-9" stroke="#fff" stroke-width="2.4" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                        <defs>
+                            <linearGradient id="shieldGrad" x1="8" y1="4" x2="40" y2="48"
+                                gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#818cf8" />
+                                <stop offset="1" stop-color="#4f46e5" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+
+                <h1 class="auth-title">Secure Identity<br />Gateway</h1>
+                <p class="auth-desc">Official civic grievance registration platform. Authenticate to continue.</p>
+
+                <!-- Toggle -->
+                <div class="auth-toggle">
+                    <button class="toggle-btn active" id="btn-login" onclick="setAuthMode('login')">User Login</button>
+                    <button class="toggle-btn" id="btn-signup" onclick="setAuthMode('signup')">Create Profile</button>
+                </div>
+
+                <!-- Inline auth error -->
+                <div id="auth-error"
+                    style="display:none;background:rgba(239,68,68,0.15);border:1px solid rgba(239,68,68,0.4);border-radius:10px;padding:10px 14px;margin-bottom:14px;color:#fca5a5;font-size:13px;font-weight:500;text-align:center;">
+                </div>
+
+                <!-- Form -->
+                <form class="auth-form" id="auth-form" onsubmit="handleAuth(event)">
+                    <div class="form-group" id="name-group" style="display:none">
+                        <label class="form-label" for="full-name">Full Name</label>
+                        <input type="text" id="full-name" class="form-input" placeholder="Rajesh Kumar"
+                            autocomplete="name" />
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="phone">Mobile Number</label>
+                        <div class="phone-input-wrap">
+                            <span class="phone-code">+91</span>
+                            <input type="tel" id="phone" class="form-input phone-input" placeholder="98765 43210"
+                                maxlength="10" autocomplete="tel" required />
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="password">
+                            <span id="pass-label">Password</span>
+                        </label>
+                        <div class="pass-wrap">
+                            <input type="password" id="password" class="form-input" placeholder="••••••••" required />
+                            <button type="button" class="pass-toggle" onclick="togglePass()">
+                                <svg id="eye-icon" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                                    <circle cx="12" cy="12" r="3" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="form-group" id="confirm-group" style="display:none">
+                        <label class="form-label" for="confirm-pass">Confirm Password</label>
+                        <div class="pass-wrap">
+                            <input type="password" id="confirm-pass" class="form-input" placeholder="••••••••" />
+                        </div>
+                    </div>
+
+                    <!-- District & Locality (Signup only) -->
+                    <div id="location-group" style="display:none">
+                        <div class="form-group">
+                            <label class="form-label" for="user-district">District</label>
+                            <div class="auth-select-wrap">
+                                <select id="user-district" class="form-input auth-select"
+                                    onchange="populateUserLocality()">
+                                    <option value="">Select your district…</option>
+                                    <option>Thiruvananthapuram</option>
+                                    <option>Kollam</option>
+                                    <option>Pathanamthitta</option>
+                                    <option>Alappuzha</option>
+                                    <option>Kottayam</option>
+                                    <option>Idukki</option>
+                                    <option>Ernakulam</option>
+                                    <option>Thrissur</option>
+                                    <option>Palakkad</option>
+                                    <option>Malappuram</option>
+                                    <option>Kozhikode</option>
+                                    <option>Wayanad</option>
+                                    <option>Kannur</option>
+                                    <option>Kasaragod</option>
+                                </select>
+                                <svg class="auth-select-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2.5">
+                                    <polyline points="6 9 12 15 18 9" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="form-group" id="locality-group-user" style="display:none">
+                            <label class="form-label" for="user-locality">Locality</label>
+                            <div class="auth-select-wrap">
+                                <select id="user-locality" class="form-input auth-select">
+                                    <option value="">Select locality…</option>
+                                </select>
+                                <svg class="auth-select-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2.5">
+                                    <polyline points="6 9 12 15 18 9" />
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="forgot-link" class="forgot-link">
+                        <a href="#" onclick="return false">Forgot password?</a>
+                    </div>
+
+                    <button type="submit" class="btn-primary btn-full" id="auth-submit">
+                        <span id="auth-btn-label">Login Securely</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6" />
+                        </svg>
+                    </button>
+                </form>
+
+                <p class="auth-footer-note">Protected under Kerala IT Act. Your data is encrypted and secure.</p>
+            </div>
+        </section>
+
+        <!-- ============================================================
+       SCREEN: HOME DASHBOARD
+  ============================================================ -->
+        <section id="screen-home" class="screen">
+            <!-- Hero -->
+            <div class="hero-section">
+                <div class="hero-badge">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+                        <circle cx="12" cy="12" r="10" />
+                    </svg>
+                    OFFICIAL PORTAL — KERALA GOVERNMENT
+                </div>
+                <h2 class="hero-title">Official Grievance<br /><span class="gradient-text">Portal</span></h2>
+                <p class="hero-desc">A single window for every citizen to raise, track, and resolve civic issues with
+                    full transparency.</p>
+
+                <!-- Stats Strip -->
+                <div class="stats-strip">
+                    <div class="stat-item">
+                        <span class="stat-num">12,450</span>
+                        <span class="stat-lbl">Resolved</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">3,280</span>
+                        <span class="stat-lbl">Active</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">94%</span>
+                        <span class="stat-lbl">Satisfaction</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Primary Action -->
+            <div class="home-cards">
+                <button class="primary-card" onclick="navigateTo('report')" aria-label="Register a new complaint">
+                    <div class="primary-card-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 5v14m-7-7h14" />
+                        </svg>
+                    </div>
+                    <div class="primary-card-body">
+                        <span class="card-label-sm">QUICK ACTION</span>
+                        <h3 class="primary-card-title">Register Complaint</h3>
+                        <p class="primary-card-desc">File a new grievance with voice, text, or image evidence.</p>
+                    </div>
+                    <div class="primary-card-arrow">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5">
+                            <polyline points="9 18 15 12 9 6" />
+                        </svg>
+                    </div>
+                </button>
+
+                <div class="secondary-cards">
+                    <button class="secondary-card" onclick="navigateTo('tracker')" aria-label="Track your complaint">
+                        <div class="secondary-card-icon amber">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8" />
+                                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                            </svg>
+                        </div>
+                        <span class="card-label-sm">STATUS</span>
+                        <h4 class="secondary-card-title">Track Complaint</h4>
+                        <p class="secondary-card-desc">Monitor resolution progress in real-time.</p>
+                    </button>
+
+                    <button class="secondary-card" onclick="showGuidelines()" aria-label="Help and Guidelines">
+                        <div class="secondary-card-icon emerald">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                                <line x1="12" y1="17" x2="12.01" y2="17" />
+                            </svg>
+                        </div>
+                        <span class="card-label-sm">SUPPORT</span>
+                        <h4 class="secondary-card-title">Help &amp; Guidelines</h4>
+                        <p class="secondary-card-desc">How to file effectively.</p>
+                    </button>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="home-section-title">
+                    <span class="card-label-sm">RECENT ACTIVITY</span>
+                </div>
+                <div class="recent-list" id="recent-list"></div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+       SCREEN: NEW COMPLAINT (REPORT)
+  ============================================================ -->
+        <section id="screen-report" class="screen">
+            <div class="report-header">
+                <span class="card-label-sm">NEW COMPLAINT</span>
+                <h2 class="section-title">Report an Issue</h2>
+                <p class="section-desc">Your grievance will be assigned to the relevant department within 24 hours.</p>
+            </div>
+
+            <form class="report-form" id="report-form" onsubmit="submitComplaint(event)">
+
+                <!-- Text Description & Voice Recording -->
+                <div class="form-group">
+                    <label class="form-label" for="description">Description (Text or Voice)</label>
+                    <textarea id="description" class="form-textarea" rows="5"
+                        placeholder="Describe the issue in detail, or tap the mic to record a voice note…"
+                        oninput="hideInvalidWarning()"></textarea>
+
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 8px;">
+                        <!-- Inline voice controls -->
+                        <div class="inline-voice-controls" style="display:flex; align-items:center; gap:10px;">
+                            <button type="button" class="mic-btn-small" id="mic-btn" onclick="toggleRecording()"
+                                aria-label="Start Voice Recording"
+                                style="background:rgba(99,102,241,0.1); border:1px solid rgba(99,102,241,0.3); color:#818cf8; border-radius:30px; padding:6px 14px; display:flex; align-items:center; gap:6px; font-size:0.8rem; font-weight:600; cursor:pointer; transition:all 0.2s;">
+                                <svg id="mic-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z" />
+                                    <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                                    <line x1="12" y1="19" x2="12" y2="23" />
+                                    <line x1="8" y1="23" x2="16" y2="23" />
+                                </svg>
+                                <span id="voice-status">Record Voice</span>
+                            </button>
+                            <div id="voice-wave" class="voice-wave hidden" style="height:16px;">
+                                <span></span><span></span><span></span><span></span><span></span>
+                            </div>
+                            <div id="voice-recorded" class="voice-recorded hidden"
+                                style="background:none; border:none; padding:0; margin:0; font-size:0.8rem; display:flex; align-items:center; gap:4px; color:#34d399;">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <polyline points="20 6 9 17 4 12" />
+                                </svg>
+                                <span id="voice-duration">Voice attached</span>
+                                <button type="button" class="clear-voice" onclick="clearRecording()"
+                                    aria-label="Remove voice note"
+                                    style="margin-left:4px; background:none; border:none; color:#ef4444; font-size:1rem; font-weight:bold; cursor:pointer;">✕</button>
+                            </div>
+                        </div>
+
+                        <div class="char-count"><span id="char-num">0</span> / 600</div>
+                    </div>
+                </div>
+
+                <!-- Attachments -->
+                <div class="attach-section">
+                    <span class="card-label-sm">EVIDENCE</span>
+                    <div class="attach-btns">
+                        <button type="button" class="attach-btn" onclick="triggerImageUpload()"
+                            aria-label="Attach Image">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                                <circle cx="8.5" cy="8.5" r="1.5" />
+                                <polyline points="21 15 16 10 5 21" />
+                            </svg>
+                            <span>Attach Image</span>
+                        </button>
+                        <button type="button" class="attach-btn" onclick="openCameraModal()" aria-label="Take Photo">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                                <circle cx="12" cy="13" r="4" />
+                            </svg>
+                            <span>Take Photo</span>
+                        </button>
+                        <button type="button" class="attach-btn" onclick="tagLocation()" aria-label="Tag GPS Location">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            <span>Tag Location</span>
+                        </button>
+                    </div>
+                    <div id="image-preview-wrap" class="image-preview-wrap hidden"
+                        style="margin-top:10px;position:relative;">
+                    </div>
+                    <!-- Remove photo link (shown when preview is visible) -->
+                    <div id="remove-photo-row" style="display:none;margin-top:6px">
+                        <button type="button" onclick="removePhoto()"
+                            style="font-size:0.75rem;color:#ef4444;background:none;border:none;cursor:pointer;padding:0;font-weight:600">✕
+                            Remove photo</button>
+                    </div>
+
+                    <input type="file" id="image-upload" accept="image/*" multiple style="display:none"
+                        onchange="previewImages(event)" />
+                </div>
+
+                <!-- Submit -->
+                <button type="submit" class="btn-primary btn-full btn-submit" id="submit-btn">
+                    <span id="submit-label">Submit Complaint</span>
+                    <div id="submit-spinner" class="spinner hidden"></div>
+                </button>
+            </form>
+
+            <!-- Success Overlay -->
+            <div id="success-overlay" class="success-overlay hidden">
+                <div class="success-card">
+                    <div class="success-icon">
+                        <svg width="44" height="44" viewBox="0 0 48 48" fill="none">
+                            <circle cx="24" cy="24" r="24" fill="url(#successGrad)" />
+                            <path d="M14 24l8 8 12-12" stroke="#fff" stroke-width="3" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <defs>
+                                <linearGradient id="successGrad" x1="0" y1="0" x2="48" y2="48">
+                                    <stop stop-color="#34d399" />
+                                    <stop offset="1" stop-color="#059669" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="success-title">Complaint Registered!</h3>
+                    <p class="success-desc" id="success-desc">Your grievance has been successfully submitted.</p>
+                    <div class="success-id">Ref No: KL-2026-<span id="ref-num"></span></div>
+                    <button class="btn-primary" onclick="afterSuccess()">View in Tracker</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================================================
+       SCREEN: TRACKER
+  ============================================================ -->
+        <section id="screen-tracker" class="screen">
+            <div class="tracker-header">
+                <span class="card-label-sm">COMPLAINT TRACKER</span>
+                <h2 class="section-title">Your Grievances</h2>
+            </div>
+
+            <!-- Impact Stats -->
+            <div class="tracker-stats">
+                <div class="stat-card processing">
+                    <div class="stat-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="12 6 12 12 16 14" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="stat-card-num">4</div>
+                        <div class="stat-card-lbl">Processing</div>
+                    </div>
+                </div>
+                <div class="stat-card solved">
+                    <div class="stat-card-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                    </div>
+                    <div>
+                        <div class="stat-card-num">11</div>
+                        <div class="stat-card-lbl">Solved</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Search -->
+            <div class="tracker-search-wrap">
+                <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <input type="search" id="tracker-search" class="tracker-search" placeholder="Search complaints…"
+                    oninput="filterComplaints()" aria-label="Search complaints" />
+            </div>
+
+            <!-- Filter Chips -->
+            <div class="filter-chips">
+                <button class="chip active" onclick="setFilter('all', this)">All</button>
+                <button class="chip" onclick="setFilter('Pending', this)">Pending</button>
+                <button class="chip" onclick="setFilter('In-Progress', this)">In-Progress</button>
+                <button class="chip" onclick="setFilter('Resolved', this)">Resolved</button>
+            </div>
+
+            <!-- Complaints Feed -->
+            <div class="complaints-feed" id="complaints-feed"></div>
+        </section>
+
+        <!-- ============================================================
+       BOTTOM NAVIGATION
+  ============================================================ -->
+        <nav id="bottom-nav" class="bottom-nav hidden">
+            <button class="nav-tab active" id="tab-home" onclick="navigateTo('home')" aria-label="Home">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                    <polyline points="9 22 9 12 15 12 15 22" />
+                </svg>
+                <span>HOME</span>
+            </button>
+            <button class="nav-tab report-tab" id="tab-report" onclick="navigateTo('report')" aria-label="Report">
+                <div class="report-fab">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="12" y1="5" x2="12" y2="19" />
+                        <line x1="5" y1="12" x2="19" y2="12" />
+                    </svg>
+                </div>
+                <span>REPORT</span>
+            </button>
+            <button class="nav-tab" id="tab-tracker" onclick="navigateTo('tracker')" aria-label="Tracker">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="8" y1="6" x2="21" y2="6" />
+                    <line x1="8" y1="12" x2="21" y2="12" />
+                    <line x1="8" y1="18" x2="21" y2="18" />
+                    <line x1="3" y1="6" x2="3.01" y2="6" />
+                    <line x1="3" y1="12" x2="3.01" y2="12" />
+                    <line x1="3" y1="18" x2="3.01" y2="18" />
+                </svg>
+                <span>TRACKER</span>
+            </button>
+        </nav>
+
+        <!-- Notification Panel -->
+        <div id="notif-panel" class="notif-panel hidden">
+            <div class="notif-panel-header">
+                <span class="card-label-sm">NOTIFICATIONS</span>
+                <button class="notif-close" onclick="closeNotif()">✕</button>
+            </div>
+            <div class="notif-list" id="notif-list"></div>
+        </div>
+        <div id="notif-overlay" class="notif-overlay hidden" onclick="closeNotif()"></div>
+
+        <!-- Guidelines Modal -->
+        <div id="guidelines-modal" class="modal-overlay hidden" onclick="closeModal(event)">
+            <div class="modal-card">
+                <h3 class="modal-title">Help &amp; Guidelines</h3>
+                <ul class="guidelines-list">
+                    <li><strong>Be Specific:</strong> Clearly describe the issue, location, and duration.</li>
+                    <li><strong>Add Evidence:</strong> Photos and voice notes accelerate resolution.</li>
+                    <li><strong>Use GPS:</strong> Tagging location ensures routing to the correct department.</li>
+                    <li><strong>Track Status:</strong> Use the Tracker tab for real-time updates.</li>
+                    <li><strong>Reference ID:</strong> Note your Reference Number for follow-ups.</li>
+                    <li><strong>Escalation:</strong> Unresolved complaints are automatically escalated after 14 days.
+                    </li>
+                </ul>
+                <button class="btn-primary btn-full" onclick="closeModal()">Got it</button>
+            </div>
+        </div>
+
+    </div><!-- end #app -->
+
+    <!-- ============================================================
+         PHOTO WARNING MODAL
+    ============================================================ -->
+    <div id="photo-warning-modal"
+        style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.7);z-index:9998;align-items:center;justify-content:center">
+        <div
+            style="background:#1e293b;border:1px solid rgba(255,255,255,0.12);border-radius:20px;padding:30px 28px;max-width:430px;width:90vw;box-shadow:0 30px 80px rgba(0,0,0,0.6)">
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px">
+                <span style="font-size:2rem">⚠️</span>
+                <h3 style="color:#f1f5f9;margin:0;font-size:1.05rem;font-weight:800">Photo Submission Notice</h3>
+            </div>
+            <p style="color:#cbd5e1;font-size:0.85rem;line-height:1.75;margin:0 0 12px">
+                Only submit photos that <strong style="color:#fbbf24">clearly show a public civic infrastructure
+                    issue</strong> — such as a pothole, broken pipe, overflowing garbage, power outage, or faulty
+                streetlight.
+            </p>
+            <div
+                style="background:rgba(239,68,68,0.1);border-left:3px solid #ef4444;border-radius:8px;padding:10px 14px;margin-bottom:16px">
+                <p style="color:#fca5a5;font-size:0.8rem;line-height:1.65;margin:0">
+                    🚫 Submitting <strong>selfies, personal photos, random images, or misleading content</strong>
+                    constitutes <strong>misuse of a government grievance service</strong> and may result in a
+                    <strong>penalty under applicable law</strong>.
+                </p>
+            </div>
+            <p style="color:#64748b;font-size:0.73rem;margin:0 0 20px">Your image will be <strong
+                    style="color:#94a3b8">automatically reviewed by AI</strong>. Invalid photos will be rejected and not
+                forwarded to any department.</p>
+            <div style="display:flex;gap:10px;justify-content:flex-end">
+                <button onclick="closePhotoWarning()"
+                    style="padding:9px 18px;border-radius:10px;border:1.5px solid rgba(255,255,255,0.15);background:transparent;color:#94a3b8;cursor:pointer;font-size:0.82rem">Cancel</button>
+                <button onclick="proceedWithPhoto()"
+                    style="padding:9px 22px;border-radius:10px;border:none;background:#3b82f6;color:#fff;cursor:pointer;font-weight:700;font-size:0.82rem">I
+                    Understand — Proceed</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         CAMERA MODAL
+    ============================================================ -->
+    <div id="camera-modal" class="modal-overlay hidden" onclick="closeCameraModalContainer(event)">
+        <div class="modal-card" style="width:90%; max-width:400px; padding:20px; text-align:center;">
+            <h3 class="modal-title" style="margin-bottom:15px;">Take Photo</h3>
+            <div
+                style="position:relative; width:100%; border-radius:12px; overflow:hidden; background:#000; aspect-ratio:3/4;">
+                <video id="camera-feed" autoplay playsinline style="width:100%; height:100%; object-fit:cover;"></video>
+            </div>
+            <div style="margin-top:20px; display:flex; gap:10px;">
+                <button class="btn-secondary btn-full"
+                    style="background:rgba(255,255,255,0.1); border:1px solid rgba(255,255,255,0.2); padding:10px; border-radius:10px; color:#e2e8f0; font-weight:600;"
+                    onclick="closeCameraModal()">Cancel</button>
+                <button class="btn-primary btn-full" onclick="capturePhoto()">Capture</button>
+            </div>
+            <canvas id="camera-canvas" style="display:none;"></canvas>
+        </div>
+    </div>
+
+    <!-- ============================================================
+         PROFILE MODAL
+    ============================================================ -->
+    <div id="profile-modal" class="profile-modal-overlay hidden" onclick="closeProfileModal(event)">
+        <div class="profile-modal-sheet">
+            <div class="profile-modal-handle"></div>
+
+            <!-- Header -->
+            <div class="profile-modal-header">
+                <div class="profile-avatar-lg" id="pm-avatar">R</div>
+                <div class="profile-modal-title-group">
+                    <h3 class="profile-modal-name" id="pm-name">Citizen</h3>
+                    <span class="profile-modal-sub">Registered Citizen</span>
+                </div>
+                <button class="profile-modal-close" onclick="closeProfileModal()" aria-label="Close">✕</button>
+            </div>
+
+            <!-- Info rows -->
+            <div class="profile-info-list">
+                <div class="profile-info-row">
+                    <div class="profile-info-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.6 3.4a2 2 0 0 1 1.99-2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.96-.93a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                    </div>
+                    <div class="profile-info-body">
+                        <span class="profile-info-label">Mobile</span>
+                        <span class="profile-info-value" id="pm-phone">—</span>
+                    </div>
+                </div>
+                <div class="profile-info-row">
+                    <div class="profile-info-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                    </div>
+                    <div class="profile-info-body">
+                        <span class="profile-info-label">District</span>
+                        <span class="profile-info-value" id="pm-district">—</span>
+                    </div>
+                </div>
+                <div class="profile-info-row">
+                    <div class="profile-info-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                        </svg>
+                    </div>
+                    <div class="profile-info-body">
+                        <span class="profile-info-label">Locality</span>
+                        <span class="profile-info-value" id="pm-locality">—</span>
+                    </div>
+                </div>
+                <div class="profile-info-row">
+                    <div class="profile-info-icon">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+                            <line x1="16" y1="2" x2="16" y2="6" />
+                            <line x1="8" y1="2" x2="8" y2="6" />
+                            <line x1="3" y1="10" x2="21" y2="10" />
+                        </svg>
+                    </div>
+                    <div class="profile-info-body">
+                        <span class="profile-info-label">Member Since</span>
+                        <span class="profile-info-value" id="pm-joined">—</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logout -->
+            <button class="profile-logout-btn" onclick="logoutCitizen()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                    <polyline points="16 17 21 12 16 7" />
+                    <line x1="21" y1="12" x2="9" y2="12" />
+                </svg>
+                Sign Out
+            </button>
+        </div>
+    </div>
+
+    <style>
+        /* Tracker complaint cards */
+        .complaint-card {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+            padding: 14px 16px;
+            margin-bottom: 12px;
+        }
+
+        .cc-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+
+        .cc-ref {
+            font-size: 0.72rem;
+            font-weight: 700;
+            color: #6366f1;
+            font-family: monospace;
+        }
+
+        .cc-badge {
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 2px 9px;
+            border-radius: 20px;
+        }
+
+        .cc-text {
+            font-size: 0.875rem;
+            color: var(--slate-800, #1e293b);
+            margin: 4px 0 8px;
+            line-height: 1.4;
+        }
+
+        .cc-meta {
+            flex-wrap: wrap;
+            gap: 8px;
+            font-size: 0.72rem;
+            color: var(--text-muted, #94a3b8);
+        }
+
+        .cc-cat {
+            background: rgba(99, 102, 241, 0.12);
+            color: #818cf8;
+            padding: 2px 7px;
+            border-radius: 10px;
+        }
+
+        .cc-date {
+            margin-left: auto;
+        }
+
+        .empty-state-msg {
+            padding: 40px 20px;
+            text-align: center;
+            color: var(--text-muted, #94a3b8);
+            font-size: 0.875rem;
+        }
+
+        /* Recent activity items */
+        .recent-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            cursor: pointer;
+        }
+
+        .recent-item:last-child {
+            border-bottom: none;
+        }
+
+        .recent-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #6366f1;
+            flex-shrink: 0;
+        }
+
+        .recent-body {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .recent-cat {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--text-primary, #e2e8f0);
+        }
+
+        .recent-dept {
+            font-size: 0.72rem;
+            color: var(--text-muted, #94a3b8);
+        }
+
+        .recent-status {
+            font-size: 0.7rem;
+            font-weight: 600;
+            color: #6366f1;
+        }
+
+        /* Image preview */
+        .preview-img {
+            width: 80px;
+            height: 80px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 4px;
+        }
+
+        /* ── Profile Modal ── */
+        .profile-modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(4px);
+            z-index: 300;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+        }
+
+        .profile-modal-overlay.hidden {
+            display: none !important;
+        }
+
+        .profile-modal-sheet {
+            background: var(--slate-50, #f8fafc);
+            border-radius: 28px 28px 0 0;
+            width: 100%;
+            max-width: 440px;
+            padding: 12px 24px 40px;
+            box-shadow: 0 -8px 40px rgba(0, 0, 0, 0.18);
+            animation: slideUp 0.28s cubic-bezier(0.4, 0, 0.2, 1) both;
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(100%);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .profile-modal-handle {
+            width: 40px;
+            height: 4px;
+            background: var(--slate-200, #e2e8f0);
+            border-radius: 99px;
+            margin: 0 auto 20px;
+        }
+
+        .profile-modal-header {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+
+        .profile-avatar-lg {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #818cf8, #4f46e5);
+            color: white;
+            font-size: 20px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .profile-modal-title-group {
+            flex: 1;
+        }
+
+        .profile-modal-name {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--slate-900, #0f172a);
+            margin: 0 0 2px;
+        }
+
+        .profile-modal-sub {
+            font-size: 12px;
+            color: var(--slate-500, #64748b);
+            font-weight: 500;
+        }
+
+        .profile-modal-close {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            background: var(--slate-100, #f1f5f9);
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            color: var(--slate-500, #64748b);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .profile-modal-close:hover {
+            background: var(--slate-200, #e2e8f0);
+        }
+
+        .profile-info-list {
+            background: var(--slate-100, #f1f5f9);
+            border-radius: 16px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+
+        .profile-info-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 13px 16px;
+            border-bottom: 1px solid var(--slate-200, #e2e8f0);
+        }
+
+        .profile-info-row:last-child {
+            border-bottom: none;
+        }
+
+        .profile-info-icon {
+            width: 32px;
+            height: 32px;
+            background: white;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--brand-500, #6366f1);
+            flex-shrink: 0;
+        }
+
+        .profile-info-body {
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+        }
+
+        .profile-info-label {
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--slate-400, #94a3b8);
+        }
+
+        .profile-info-value {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--slate-800, #1e293b);
+        }
+
+        .profile-logout-btn {
+            width: 100%;
+            padding: 14px;
+            border-radius: 16px;
+            border: 1.5px solid #fecaca;
+            background: #fef2f2;
+            color: #ef4444;
+            font-size: 14px;
+            font-weight: 700;
+            font-family: inherit;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            cursor: pointer;
+            transition: background 0.15s;
+        }
+
+        .profile-logout-btn:hover {
+            background: #fee2e2;
+        }
+    </style>
+
+    <!-- ── Profile Modal ──────────────────────────────────── -->
+    <div id="profile-modal" class="profile-modal-overlay hidden" onclick="closeProfileModal(event)">
+        <div class="profile-modal-sheet">
+            <div class="profile-modal-handle"></div>
+
+            <div class="profile-modal-header">
+                <div class="profile-avatar-lg" id="pm-avatar">C</div>
+                <div class="profile-modal-title-group">
+                    <p class="profile-modal-name" id="pm-name">Citizen</p>
+                    <p class="profile-modal-sub">Kerala Grievance Portal</p>
+                </div>
+                <button class="profile-modal-close" onclick="closeProfileModal()">✕</button>
+            </div>
+
+            <div class="profile-info-list">
+                <div class="profile-info-row">
+                    <div class="profile-info-icon">📱</div>
+                    <div class="profile-info-body">
+                        <span class="profile-info-label">Mobile</span>
+                        <span class="profile-info-value" id="pm-phone">—</span>
+                    </div>
+                </div>
+                <div class="profile-info-row">
+                    <div class="profile-info-icon">📍</div>
+                    <div class="profile-info-body">
+                        <span class="profile-info-label">District</span>
+                        <span class="profile-info-value" id="pm-district">—</span>
+                    </div>
+                </div>
+                <div class="profile-info-row">
+                    <div class="profile-info-icon">🏘</div>
+                    <div class="profile-info-body">
+                        <span class="profile-info-label">Locality</span>
+                        <span class="profile-info-value" id="pm-locality">—</span>
+                    </div>
+                </div>
+                <div class="profile-info-row">
+                    <div class="profile-info-icon">📅</div>
+                    <div class="profile-info-body">
+                        <span class="profile-info-label">Member Since</span>
+                        <span class="profile-info-value" id="pm-joined">—</span>
+                    </div>
+                </div>
+            </div>
+
+            <button class="profile-logout-btn" onclick="logoutCitizen()">
+                🚪 Sign Out
+            </button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+
+</html>

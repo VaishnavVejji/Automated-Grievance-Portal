@@ -1,0 +1,19 @@
+﻿
+=== ANALYSIS RESULT ===
+```json
+{
+  "issue_type": "Streetlight outage",
+  "department": "Electricity Board",
+  "severity": "HIGH",
+  "justification": "The complaint explicitly states 'No streetlight working', which directly falls under the 'Electricity Board' rules for 'streetlights not working'. The duration of '2 days' for an entire 'neighbourhood' indicates a significant safety and security concern, warranting a 'HIGH' severity."
+}
+```
+
+=== PARSED JSON ===
+{
+  "issue_type": "Streetlight outage",
+  "department": "Electricity Board",
+  "severity": "HIGH",
+  "justification": "The complaint explicitly states 'No streetlight working', which directly falls under the 'Electricity Board' rules for 'streetlights not working'. The duration of '2 days' for an entire 'neighbourhood' indicates a significant safety and security concern, warranting a 'HIGH' severity."
+}
+Could not parse JSON: 'charmap' codec can't encode character '\u2713' in position 2: character maps to <undefined>

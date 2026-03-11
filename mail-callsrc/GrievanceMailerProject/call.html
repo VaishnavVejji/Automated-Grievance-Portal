@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Call Department</title>
+</head>
+<body>
+
+<h3>Call Department</h3>
+
+<button onclick="callDept('PWD')">Call PWD</button>
+<button onclick="callDept('Electricity')">Call Electricity</button>
+<button onclick="callDept('Water')">Call Water</button>
+
+
+<script>
+function callDept(department) {
+
+    fetch(`/call/${department}`)
+    .then(response => response.json())
+    .then(data => {
+        if (data.status === "success") {
+
+            alert("Calling: " + data.phone);
+
+            window.location.href = "tel:" + data.phone;
+        } else {
+            alert("Department not found");
+        }
+    });
+}
+</script>
+
+</body>
+</html>

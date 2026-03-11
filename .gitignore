@@ -1,0 +1,51 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+backend/.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Pytest / coverage
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Node modules
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# ML models & large binary files
+backend/models/
+backend/model_training/results/
+voice to text/prjt/priority_model/
+voice to text/prjt/category_model/
+voice to text/prjt/tokenizer/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.pkl
+*.rar

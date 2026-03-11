@@ -1,0 +1,501 @@
+Complaint ID,Description,Category,Priority
+1,Street light not working in my area for 3 days,Electricity,Medium
+2,Continuous power outage during the night,Electricity,High
+3,Transformer sparks near the main road,Electricity,High
+4,Voltage fluctuation damaging my appliances,Electricity,High
+5,Electricity bill wrongly generated this month,Electricity,Low
+6,Frequent power cuts in residential colony,Electricity,Medium
+7,Water supply stopped since yesterday morning,Water,High
+8,Water pipeline leakage near school,Water,High
+9,Drinking water is muddy and not clean,Water,High
+10,Low water pressure in our apartment,Water,Medium
+11,Irregular water supply every alternate day,Water,Medium
+12,No water tanker service in emergency,Water,High
+13,City bus not stopping at designated stop,Transportation,Medium
+14,Potholes on the main road causing accidents,Transportation,High
+15,Traffic signal not working near junction,Transportation,High
+16,Broken footpath creating safety risk,Transportation,Medium
+17,Garbage truck blocking the main road,Transportation,Low
+18,Too much traffic jam during office hours,Transportation,Medium
+19,Street lights flickering continuously,Electricity,Low
+20,Live wire hanging dangerously near park,Electricity,High
+21,Frequent tripping of power in rainy season,Electricity,Medium
+22,Transformer overloaded during peak hours,Electricity,High
+23,Delay in electricity bill updates online,Electricity,Low
+24,Drinking water pipeline burst near hospital,Water,High
+25,No response from water board helpline,Water,Medium
+26,Smelly water supply in our region,Water,Medium
+27,Repeated sewage water mixing with supply,Water,High
+28,Poor drainage causing water logging,Water,Medium
+29,Bus drivers not following proper timing,Transportation,Low
+30,Overcrowding in public buses daily,Transportation,Medium
+31,Road construction left incomplete,Transportation,High
+32,Railway crossing gate not working properly,Transportation,High
+33,Street light wires exposed on poles,Electricity,High
+34,Electricity meter showing wrong reading,Electricity,Low
+35,Power cut during online exams,Electricity,High
+36,Current shock from public water tap,Electricity,High
+37,New connection request pending for months,Electricity,Low
+38,Tap water supply very slow during morning,Water,Medium
+39,No action taken for water tanker request,Water,Medium
+40,Underground water pipe leakage reported,Water,High
+41,Water filter plant not maintained,Water,Low
+42,Drainage water entering drinking pipeline,Water,High
+43,Traffic police absent at main circle,Transportation,Medium
+44,Speed breakers not visible at night,Transportation,Medium
+45,Overbridge construction delaying traffic,Transportation,High
+46,Bus ticket counters not working properly,Transportation,Low
+47,No pedestrian crossing near school,Transportation,Medium
+48,Heavy trucks entering no-entry zone,Transportation,High
+49,High electricity charges compared to usage,Electricity,Low
+50,Power cable hanging across road,Electricity,High
+51,Constant blackout during summer,Electricity,High
+52,Transformer blast near colony,Electricity,High
+53,Poor service response from electricity dept,Electricity,Medium
+54,Water tanker not reaching scheduled areas,Water,Medium
+55,Tap water supply only once a day,Water,Medium
+56,Water billing errors in last cycle,Water,Low
+57,Public tap broken and leaking,Water,High
+58,Rain water mixing with drinking water,Water,High
+59,City bus very irregular on weekends,Transportation,Medium
+60,Autos overcharging passengers daily,Transportation,Medium
+61,Potholes filled with rain water,Transportation,High
+62,Metro station escalator not working,Transportation,Low
+63,Railway footbridge lights not working,Transportation,Low
+64,Overcrowded metro coaches,Transportation,Medium
+65,Street light pole about to fall,Electricity,High
+66,Old wires causing short circuit,Electricity,High
+67,Electricity cut without notice,Electricity,Medium
+68,Unstable current damaging fridge,Electricity,High
+69,Delay in transformer replacement,Electricity,Medium
+70,Muddy water coming from taps,Water,High
+71,Pipeline construction blocking road,Water,Medium
+72,No water for two consecutive days,Water,High
+73,Water tank cleaning not done,Water,Medium
+74,Drainage pipeline clogged completely,Water,High
+75,Road widening incomplete for months,Transportation,High
+76,Pedestrian subway flooded in rains,Transportation,Medium
+77,Flyover lights not working at night,Transportation,Low
+78,Illegal parking blocking traffic,Transportation,Medium
+79,Road divider broken and dangerous,Transportation,High
+80,Auto rickshaw stand creating jams,Transportation,Medium
+81,Loose electric wires near shops,Electricity,High
+82,Generator noise pollution in colony,Electricity,Low
+83,Faulty electric poles sparking often,Electricity,High
+84,Sudden power cut during functions,Electricity,Medium
+85,No backup supply during outage,Electricity,Medium
+86,Pipeline leakage wasting gallons of water,Water,High
+87,Water connection pending approval,Water,Low
+88,Drinking water has foul smell,Water,High
+89,No tanker service in rural area,Water,Medium
+90,Water contamination near industry,Water,High
+91,Bus drivers skipping rural routes,Transportation,Medium
+92,Traffic signal timing mismatch,Transportation,Medium
+93,Heavy congestion in market road,Transportation,High
+94,Road accident hotspot without speed breakers,Transportation,High
+95,Cycle track encroached by vendors,Transportation,Low
+96,Delay in city bus schedule update,Transportation,Low
+97,Transformer fire due to overload,Electricity,High
+98,Street light not repaired for weeks,Electricity,Medium
+99,Power fluctuation every evening,Electricity,Medium
+100,Meter reader not visiting regularly,Electricity,Low
+101,Entire street without electricity since last night,Electricity,High
+102,Overloaded power lines near market,Electricity,High
+103,Sudden blackout without prior notice,Electricity,Medium
+104,Transformer oil leakage spotted,Electricity,High
+105,Delay in electricity complaint resolution,Electricity,Medium
+106,Tap water pipeline burst during road work,Water,High
+107,No water supply during festival,Water,High
+108,Low water pressure in higher floors,Water,Medium
+109,Mud and sand mixed with tap water,Water,High
+110,Old pipelines not replaced for years,Water,Medium
+111,Water leakage in overhead tank,Water,Medium
+112,Frequent mixing of sewage in drinking water,Water,High
+113,Public bus not stopping at proper stand,Transportation,Medium
+114,Road construction material blocking lane,Transportation,Medium
+115,Broken speed breakers damaging vehicles,Transportation,Low
+116,Traffic congestion near railway crossing,Transportation,High
+117,Auto rickshaws parked illegally at signals,Transportation,Medium
+118,Metro train late every morning,Transportation,Medium
+119,Electricity meter not showing correct reading,Electricity,Low
+120,Fuse blowing repeatedly in my area,Electricity,Medium
+121,Power cut affecting hospital equipment,Electricity,High
+122,Street lights switched off during night,Electricity,High
+123,New electricity pole request pending,Electricity,Low
+124,Water filter in public tap not replaced,Water,Medium
+125,Blackish water flowing from taps,Water,High
+126,No action taken after repeated water complaints,Water,Medium
+127,Tanker water supplied only once a week,Water,High
+128,Drainage water flooding residential area,Water,High
+129,Public buses overcrowded during peak hours,Transportation,Medium
+130,Traffic police absent in school zone,Transportation,High
+131,Bus stand without seating facility,Transportation,Low
+132,Road dividers broken in multiple areas,Transportation,Medium
+133,Street light cables lying on road,Electricity,High
+134,Damaged pole left unattended,Electricity,High
+135,Continuous power surge harming devices,Electricity,High
+136,Power cut during exam preparation,Electricity,Medium
+137,Request for street light installation pending,Electricity,Low
+138,No water during peak summer days,Water,High
+139,Contaminated water causing stomach problems,Water,High
+140,Water supply limited to 30 minutes only,Water,Medium
+141,Broken water tap in public place,Water,Medium
+142,Sewage water mixing with handpump supply,Water,High
+143,Flyover underpass not cleaned regularly,Transportation,Medium
+144,Missing road sign near junction,Transportation,Low
+145,Poor condition of city buses,Transportation,Medium
+146,Encroachment on road by shops,Transportation,High
+147,Vehicles parked on footpath illegally,Transportation,Medium
+148,Damaged bridge not repaired for months,Transportation,High
+149,Electric pole wires sparking after rain,Electricity,High
+150,Transformer not repaired despite complaint,Electricity,High
+151,Irregular power supply in rural area,Electricity,Medium
+152,Power theft through illegal connection,Electricity,High
+153,Electricity billing system not updated online,Electricity,Low
+154,Water tank cleaning never done,Water,Medium
+155,No tanker service despite repeated requests,Water,Medium
+156,Poor quality drinking water from taps,Water,High
+157,Broken underground water pipe flooding road,Water,High
+158,Water pressure too low for upper floors,Water,Medium
+159,Delay in sewage line repair work,Water,High
+160,Signal lights not synchronized,Transportation,Medium
+161,Frequent accidents due to no traffic lights,Transportation,High
+162,Road signs faded and unclear,Transportation,Low
+163,City bus conductor misbehaving with passengers,Transportation,Medium
+164,Bus ticketing machine not working,Transportation,Low
+165,Heavy vehicles allowed inside residential area,Transportation,High
+166,Transformer overloaded causing noise,Electricity,High
+167,High electricity charges without usage,Electricity,Low
+168,Power cut during public event,Electricity,High
+169,Inadequate number of street lights,Electricity,Medium
+170,Faulty wires near transformer,Electricity,High
+171,No proper drainage pipeline maintenance,Water,Medium
+172,Water tanker drivers demanding extra money,Water,Low
+173,No action on broken water pipeline,Water,High
+174,Extremely salty water supplied,Water,High
+175,Water clogging due to pipeline breakage,Water,Medium
+176,Untreated sewage directly flowing into river,Water,High
+177,Pedestrian crossing signals not working,Transportation,Medium
+178,Poor condition of city bus shelters,Transportation,Low
+179,Lack of proper sign boards in new areas,Transportation,Medium
+180,Heavy traffic during festival season,Transportation,High
+181,Public buses frequently breaking down,Transportation,Medium
+182,Accident due to damaged road divider,Transportation,High
+183,Electricity poles installed too close to houses,Electricity,Medium
+184,Live wire lying unattended after storm,Electricity,High
+185,Fuse box sparking dangerously,Electricity,High
+186,Request for new electricity connection ignored,Electricity,Low
+187,Street lights remain switched on during day,Electricity,Low
+188,Dirty water supply in colony,Water,High
+189,Delay in tanker arrival every day,Water,Medium
+190,Frequent interruption in water supply,Water,Medium
+191,Underground leakage causing sinkholes,Water,High
+192,Handpump not functioning in village,Water,High
+193,Flyover construction debris left on road,Transportation,Medium
+194,Frequent breakdown of metro escalators,Transportation,Low
+195,Road accidents due to lack of zebra crossing,Transportation,High
+196,Traffic congestion at toll booths,Transportation,High
+197,No maintenance of cycle tracks,Transportation,Low
+198,Overcharging of bus tickets in rural routes,Transportation,Medium
+199,Long waiting time for public transport,Transportation,Medium
+200,Street lights not repaired for 2 months,Electricity,Medium
+201,Low water pressure in taps,Water,High
+202,Unscheduled load shedding issue,Electricity,High
+203,City bus skipping designated stop,Transportation,Medium
+204,Pipeline leakage near market,Water,High
+205,Traffic signal malfunctioning,Transportation,High
+206,No tanker provided in emergency,Water,High
+207,Irregular water supply in colony,Water,Low
+208,Unregulated auto-rickshaw fares,Transportation,High
+209,Pipeline leakage near market,Water,High
+210,Unscheduled load shedding issue,Electricity,Low
+211,Street divider damaged,Transportation,Low
+212,Sewage mixing with water supply,Water,Low
+213,Live wire hanging dangerously,Electricity,Low
+214,Unscheduled load shedding issue,Electricity,Low
+215,Broken footpath unsafe for pedestrians,Transportation,Medium
+216,Frequent power interruptions,Electricity,High
+217,Heavy traffic jam during peak hours,Transportation,High
+218,Transformer making loud noise,Electricity,Medium
+219,No zebra crossing at busy road,Transportation,Low
+220,Pipeline leakage near market,Water,Medium
+221,Live wire hanging dangerously,Electricity,Low
+222,No zebra crossing at busy road,Transportation,Low
+223,Garbage truck blocking road,Transportation,High
+224,Transformer making loud noise,Electricity,Medium
+225,Voltage fluctuation damaging devices,Electricity,High
+226,Live wire hanging dangerously,Electricity,Medium
+227,Delay in water tanker arrival,Water,Low
+228,Pipeline leakage near market,Water,High
+229,Broken underground pipeline,Water,Medium
+230,No zebra crossing at busy road,Transportation,High
+231,Low water pressure in taps,Water,High
+232,Sewage mixing with water supply,Water,Low
+233,Unregulated auto-rickshaw fares,Transportation,Low
+234,Street light not working in my lane,Electricity,Low
+235,Irregular water supply in colony,Water,Medium
+236,Water supply not available in morning,Water,High
+237,Sewage mixing with water supply,Water,Low
+238,Sewage mixing with water supply,Water,High
+239,Unregulated auto-rickshaw fares,Transportation,Medium
+240,Sparks seen near transformer,Electricity,High
+241,Electric bill incorrect this month,Electricity,Low
+242,City bus skipping designated stop,Transportation,Low
+243,Pipeline leakage near market,Water,High
+244,Power outage since last night,Electricity,High
+245,Pipeline leakage near market,Water,High
+246,Street divider damaged,Transportation,Medium
+247,Heavy traffic jam during peak hours,Transportation,Medium
+248,Electric bill incorrect this month,Electricity,Medium
+249,Garbage truck blocking road,Transportation,Medium
+250,Live wire hanging dangerously,Electricity,Medium
+251,Large potholes causing accidents,Transportation,Medium
+252,Pipeline leakage near market,Water,High
+253,Transformer making loud noise,Electricity,Low
+254,Large potholes causing accidents,Transportation,Medium
+255,Unscheduled load shedding issue,Electricity,High
+256,Delay in water tanker arrival,Water,High
+257,Unscheduled load shedding issue,Electricity,Medium
+258,Water contamination reported,Water,Medium
+259,Transformer making loud noise,Electricity,Low
+260,Street divider damaged,Transportation,High
+261,Irregular water supply in colony,Water,Low
+262,Transformer making loud noise,Electricity,High
+263,Damaged speed breakers causing risk,Transportation,High
+264,Broken underground pipeline,Water,Medium
+265,Water contamination reported,Water,High
+266,Voltage fluctuation damaging devices,Electricity,Medium
+267,Unregulated auto-rickshaw fares,Transportation,Medium
+268,Pipeline leakage near market,Water,High
+269,Live wire hanging dangerously,Electricity,Low
+270,Low water pressure in taps,Water,High
+271,Broken underground pipeline,Water,Medium
+272,Pipeline leakage near market,Water,High
+273,Delay in water tanker arrival,Water,High
+274,High voltage damaging electronics,Electricity,High
+275,Traffic signal malfunctioning,Transportation,Low
+276,Water supply not available in morning,Water,Low
+277,Drinking water muddy and unsafe,Water,Low
+278,Transformer making loud noise,Electricity,High
+279,Sparks seen near transformer,Electricity,Low
+280,Unscheduled load shedding issue,Electricity,Low
+281,Garbage truck blocking road,Transportation,Medium
+282,Electric bill incorrect this month,Electricity,Medium
+283,Low water pressure in taps,Water,Low
+284,Drinking water muddy and unsafe,Water,High
+285,Street light not working in my lane,Electricity,High
+286,No tanker provided in emergency,Water,Low
+287,Large potholes causing accidents,Transportation,Medium
+288,Heavy traffic jam during peak hours,Transportation,High
+289,Broken footpath unsafe for pedestrians,Transportation,Medium
+290,Drinking water muddy and unsafe,Water,High
+291,Electric bill incorrect this month,Electricity,Medium
+292,Sewage mixing with water supply,Water,Medium
+293,Unregulated auto-rickshaw fares,Transportation,Medium
+294,Unscheduled load shedding issue,Electricity,Low
+295,Garbage truck blocking road,Transportation,Medium
+296,Broken underground pipeline,Water,Low
+297,City bus skipping designated stop,Transportation,High
+298,No zebra crossing at busy road,Transportation,High
+299,Heavy traffic jam during peak hours,Transportation,Medium
+300,Water supply not available in morning,Water,High
+301,Power cut during medical emergency,Electricity,High
+302,Voltage stabilizer not helping due to fluctuations,Electricity,High
+303,Delay in new pole installation,Electricity,Medium
+304,Transformer sparks ignored by staff,Electricity,High
+305,Old underground cables breaking often,Electricity,Medium
+306,No water supply during weekends,Water,High
+307,Water not reaching upper floors,Water,Medium
+308,Frequent pipeline bursts in colony,Water,High
+309,Smelly water in government offices,Water,High
+310,Delay in tanker registration complaints,Water,Low
+311,Contaminated drinking water in schools,Water,High
+312,Sewage entering drinking water lines,Water,High
+313,Metro station escalator broken,Transportation,Medium
+314,Road construction left incomplete,Transportation,High
+315,Flyover joints damaged,Transportation,High
+316,Long waiting times for buses,Transportation,Medium
+317,No proper sign boards at bus depot,Transportation,Low
+318,Traffic lights switching irregularly,Transportation,Medium
+319,Electric pole broken by vehicle accident,Electricity,High
+320,Transformer caught fire in rain,Electricity,High
+321,Wrong bill amount not corrected,Electricity,Low
+322,Delay in repairing faulty lines,Electricity,Medium
+323,High risk from dangling electric wires,Electricity,High
+324,Poor quality tap water supply,Water,High
+325,Delay in pipeline maintenance,Water,Medium
+326,Water tanker supplying less quantity,Water,Medium
+327,Pipeline leakage inside hospital,Water,High
+328,Contaminated water tanks in apartments,Water,High
+329,Street water clogging after rains,Water,Medium
+330,Traffic congestion due to encroachments,Transportation,High
+331,Lack of proper zebra crossings,Transportation,Low
+332,Road damaged after heavy rain,Transportation,High
+333,Public buses overcrowded always,Transportation,High
+334,Traffic police not active in evenings,Transportation,Medium
+335,Street parking causing traffic jams,Transportation,Medium
+336,Power outage during festival,Electricity,High
+337,Frequent meter failures,Electricity,Medium
+338,Electricity pole sparking continuously,Electricity,High
+339,Billing department not responding,Electricity,Low
+340,New connections taking months,Electricity,Medium
+341,Water supply irregular in hostels,Water,High
+342,Dirty water in public hand pumps,Water,High
+343,Poor cleaning of water storage tanks,Water,Medium
+344,Leakage in water supply valve,Water,Medium
+345,Tanker supply delayed for days,Water,Medium
+346,Overflowing sewage at bus stand,Water,High
+347,Lack of bus shelters in rural area,Transportation,Medium
+348,Flyover construction causing traffic,Transportation,High
+349,Road signs damaged in accident,Transportation,Low
+350,Bus services cancelled frequently,Transportation,Medium
+351,Traffic congestion near schools,Transportation,High
+352,Street vendors blocking footpaths,Transportation,Medium
+353,Transformer not maintained properly,Electricity,Medium
+354,High power bills despite low usage,Electricity,Low
+355,Street lights not working for weeks,Electricity,Medium
+356,Dangerous wiring inside substation,Electricity,High
+357,Delay in fault repair during nights,Electricity,Medium
+358,Water leakage flooding basement,Water,High
+359,Delay in repairing water pipelines,Water,Medium
+360,Tanker driver demanding extra money,Water,Low
+361,Water supply only once a week,Water,High
+362,Low quality water in rural areas,Water,High
+363,Broken sewage lines not repaired,Water,High
+364,Road damaged near railway station,Transportation,High
+365,Lack of traffic signals in city,Transportation,High
+366,Roadside trees blocking road view,Transportation,Low
+367,Heavy vehicles entering city roads,Transportation,Medium
+368,Autorickshaw not using meters,Transportation,Low
+369,Transformer noise disturbing citizens,Electricity,Medium
+370,Frequent power surges damaging TVs,Electricity,High
+371,Delay in electricity restoration,Electricity,Medium
+372,High voltage damaging bulbs,Electricity,High
+373,Street lights fused in colony,Electricity,Medium
+374,No proper bill payment counters,Electricity,Low
+375,Contaminated borewell water supply,Water,High
+376,Sewage overflowing into roads,Water,High
+377,Tanker services not scheduled properly,Water,Medium
+378,Delay in fixing broken taps,Water,Low
+379,Bad odor from water supply,Water,High
+380,Low pressure water not reaching houses,Water,Medium
+381,Bus service irregular in rural area,Transportation,Medium
+382,Road divider stones broken,Transportation,Medium
+383,Lack of bus stops in new colony,Transportation,Low
+384,Overhead bridge under repair for months,Transportation,High
+385,Pedestrian crossings not maintained,Transportation,Low
+386,Flyover lights not functioning,Transportation,Medium
+387,Power cut affecting online exams,Electricity,High
+388,Delay in new meter installation,Electricity,Medium
+389,Transformer oil leaking for weeks,Electricity,High
+390,Electric wire hanging in street,Electricity,High
+391,High voltage fluctuation at night,Electricity,High
+392,Delay in resolving online complaints,Electricity,Low
+393,Poor quality water in offices,Water,Medium
+394,Tanker water not potable,Water,High
+395,Delay in water bill generation,Water,Low
+396,Water contamination due to broken pipes,Water,High
+397,Water supply cut without notice,Water,Medium
+398,Sewage smell in residential areas,Water,Medium
+399,Road dug up and left unrepaired,Transportation,High
+400,Lack of night-time traffic patrol,Transportation,Medium
+401,Transformer frequently tripping,Electricity,Medium
+402,Power outage during school exams,Electricity,High
+403,Delay in repairing faulty street light,Electricity,Medium
+404,High voltage damaging refrigerators,Electricity,High
+405,Electric poles leaning dangerously,Electricity,High
+406,Power cut without notice,Electricity,Medium
+407,Wrong electricity bill issued,Electricity,Low
+408,Frequent sparks from transformer,Electricity,High
+409,Street lights on during daytime,Electricity,Low
+410,No backup supply during outage,Electricity,Medium
+411,No water for two consecutive days,Water,High
+412,Water pipeline break near hospital,Water,High
+413,Dirty water with insects supplied,Water,High
+414,Tanker delay in summer season,Water,Medium
+415,Tap water smells like sewage,Water,High
+416,Low water pressure in apartments,Water,Medium
+417,Broken water pipe flooding streets,Water,High
+418,Tanker water charges too high,Water,Low
+419,Delay in new water connection,Water,Medium
+420,No action on water complaints,Water,Low
+421,Road damaged near bus stop,Transportation,High
+422,Heavy traffic at peak hours,Transportation,High
+423,Footpath occupied by vendors,Transportation,Medium
+424,Poor condition of local bus,Transportation,Medium
+425,No street signs near highways,Transportation,Low
+426,Road accident hotspot not fixed,Transportation,High
+427,Bus not stopping at designated stop,Transportation,Low
+428,Railway crossing without signals,Transportation,High
+429,Overcrowded metro coaches,Transportation,Medium
+430,Roads under repair for months,Transportation,High
+431,Street lights not repaired quickly,Electricity,Medium
+432,Voltage fluctuations every evening,Electricity,High
+433,Meter reading errors frequent,Electricity,Low
+434,Transformer oil leakage ignored,Electricity,High
+435,Long delay in new electricity connections,Electricity,Medium
+436,High bills despite solar usage,Electricity,Low
+437,Power failure during festivals,Electricity,High
+438,Loose wiring in public buildings,Electricity,High
+439,Electric shock incidents reported,Electricity,High
+440,Billing counter queues too long,Electricity,Low
+441,Water supply contaminated by rust,Water,Medium
+442,Water tanker services irregular,Water,Medium
+443,Sewage mixing with drinking water,Water,High
+444,Low pressure water during mornings,Water,Medium
+445,Delay in fixing municipal water taps,Water,Low
+446,Overhead tank not cleaned regularly,Water,Medium
+447,No water during power cut,Water,High
+448,Contaminated water supply in colony,Water,High
+449,Poor maintenance of water pumps,Water,Medium
+450,Delay in resolving water-related issues,Water,Low
+451,Bus routes not updated in system,Transportation,Medium
+452,Broken speed breakers on roads,Transportation,Medium
+453,Flyover construction left incomplete,Transportation,High
+454,Traffic congestion at junctions,Transportation,High
+455,No proper road marking lines,Transportation,Low
+456,Potholes causing bike accidents,Transportation,High
+457,Buses skipping rural areas,Transportation,Medium
+458,Pedestrian bridge unsafe,Transportation,High
+459,Overcrowding in city buses,Transportation,Medium
+460,Lack of traffic awareness boards,Transportation,Low
+461,Street lights fused in main road,Electricity,High
+462,Transformer not repaired in time,Electricity,Medium
+463,Wrong disconnection notice issued,Electricity,Low
+464,Voltage stabilizer unable to help,Electricity,High
+465,Electric cables crossing roads dangerously,Electricity,High
+466,Power supply not restored after storm,Electricity,High
+467,Overcharged in electricity bill,Electricity,Low
+468,Transformer noise pollution,Electricity,Medium
+469,Long delay in complaint resolution,Electricity,Medium
+470,No emergency power backup,Electricity,High
+471,Drinking water supply cut for a week,Water,High
+472,Rusty pipelines contaminating water,Water,High
+473,Tanker supply inadequate,Water,Medium
+474,Dirty water storage tanks in city,Water,Medium
+475,Delay in repairing public borewells,Water,Low
+476,Smelly water in residential colony,Water,High
+477,Water leakage near school area,Water,High
+478,Poor maintenance of water meters,Water,Medium
+479,Delay in billing corrections,Water,Low
+480,No alternate water arrangements,Water,High
+481,Road divider broken for months,Transportation,Medium
+482,Traffic jams at railway crossing,Transportation,High
+483,Road markings faded and unclear,Transportation,Low
+484,Metro construction blocking traffic,Transportation,High
+485,Lack of street lights on highways,Transportation,High
+486,Buses overcrowded at office hours,Transportation,Medium
+487,Road dug up for pipeline work,Transportation,High
+488,Insufficient pedestrian crossings,Transportation,Medium
+489,Poor traffic police presence,Transportation,Medium
+490,Roadside encroachments blocking road,Transportation,High
+491,Frequent tripping of power supply,Electricity,Medium
+492,Overloaded transformer sparks,Electricity,High
+493,Delay in resolving fuse complaints,Electricity,Medium
+494,High electricity bills in slums,Electricity,Low
+495,Street lights not fixed in colonies,Electricity,Medium
+496,Electric shock in open wires,Electricity,High
+497,Transformer failure during rain,Electricity,High
+498,Power cut during elections,Electricity,High
+499,Frequent low voltage complaints,Electricity,Medium
+500,No response from electricity helpline,Electricity,Low
